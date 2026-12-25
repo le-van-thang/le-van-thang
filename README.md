@@ -19,7 +19,7 @@
 
 ### `> cat about.md`
 
-- 🎓 **Software Engineering Senior (CMU Program)** at **Duy Tan University**, Da Nang *(GPA: 3.16/4.0)*.
+- 🎓 **Software Engineering Senior (CMU Program)** at **Duy Tan University**, Da Nang *(GPA: 3.23/4.0)*.
 - 💼 **6 months of hands-on full-stack experience at CodeGym Vietnam**, shipping real-time web applications with **Java Spring Boot 3, React, MySQL, Flyway, Docker & Kubernetes**.
 - 🔬 **Lead Student Researcher** on **FitVision 3D** — combining **React 19 + Three.js WebGL**, **Node.js Microservices**, and **PyTorch Computer Vision (`SMPLer-X` + custom `AnthCalibNet v3`)**.
 - 🎯 Focused on **clean architecture, scalable REST APIs, real-time UX, and containerized DevOps**.
