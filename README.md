@@ -1,11 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0284C7&height=200&section=header&text=Le%20Van%20Thang&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=Full-Stack%20Software%20Engineer%20%7C%20React%20%7C%20Node.js%20%7C%20Spring%20Boot%20%7C%203D%20AI&descSize=15&descAlignY=62" width="100%" alt="Le Van Thang Banner" />
-
-  <p>
-    <a href="https://git.io/typing-svg">
-      <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Full-Stack+Engineer+%7C+React+19+%2B+Node.js+%2B+Spring+Boot+3;Building+3D+WebGL+%26+Applied+Computer+Vision+Systems;Microservices+%E2%80%A2+Docker+%E2%80%A2+Kubernetes+%E2%80%A2+PostgreSQL+%2F+MySQL" alt="Typing SVG" />
-    </a>
-  </p>
+  <img src="./assets/hero-winter.svg" width="100%" alt="Le Van Thang - Winter Noel Banner" />
 
   <p>
     <a href="mailto:levanthang0166@gmail.com">
@@ -23,16 +17,16 @@
 
 ---
 
-### 👨‍💻 About Me
+### `> cat about.md`
 
-- 🎓 **Software Engineering Senior (CMU Program)** at **Duy Tan University**, Da Nang, Vietnam *(GPA: 3.16/4.0)*.
-- 💼 **6 months of hands-on full-stack experience at CodeGym Vietnam**, shipping real-time web applications with **Java Spring Boot, React, MySQL, Flyway, Docker & Kubernetes**.
+- 🎓 **Software Engineering Senior (CMU Program)** at **Duy Tan University**, Da Nang *(GPA: 3.16/4.0)*.
+- 💼 **6 months of hands-on full-stack experience at CodeGym Vietnam**, shipping real-time web applications with **Java Spring Boot 3, React, MySQL, Flyway, Docker & Kubernetes**.
 - 🔬 **Lead Student Researcher** on **FitVision 3D** — combining **React 19 + Three.js WebGL**, **Node.js Microservices**, and **PyTorch Computer Vision (`SMPLer-X` + custom `AnthCalibNet v3`)**.
-- 🎯 Focused on **clean architecture, scalable APIs, real-time UX, and production-ready DevOps**.
+- 🎯 Focused on **clean architecture, scalable REST APIs, real-time UX, and containerized DevOps**.
 
 ---
 
-### 🚀 Featured Projects
+### `> ls projects/`
 
 <table>
   <tr>
@@ -83,7 +77,7 @@
 
 ---
 
-### 🛠️ Tech Stack
+### `> ls stack/`
 
 | Domain | Technologies |
 | :--- | :--- |
@@ -94,7 +88,7 @@
 
 ---
 
-### 📊 GitHub Analytics & Contribution Activity
+### `> git stats --since="1 year ago"`
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=le-van-thang&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" height="165" alt="GitHub Stats" />
@@ -109,8 +103,6 @@
   <img src="https://raw.githubusercontent.com/le-van-thang/le-van-thang/output/github-contribution-grid-snake.svg" alt="Contribution Snake" />
 </div>
 
----
-
 <div align="center">
-  <sub>Open to <b>Fresher Full-Stack &amp; Frontend Developer</b> opportunities in Da Nang / Remote · Let's connect!</sub>
+  <img src="./assets/footer-winter.svg" width="100%" alt="Merry Christmas & Happy Coding" />
 </div>
