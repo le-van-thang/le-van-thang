@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 88" width="900" height="88">
+  <defs>
+    <linearGradient id="fbg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#070D19"/>
+      <stop offset="50%" stop-color="#0F1F3D"/>
+      <stop offset="100%" stop-color="#070D19"/>
+    </linearGradient>
+    <clipPath id="fclip">
+      <rect width="900" height="88" rx="12" ry="12"/>
+    </clipPath>
+    <style>
+      .fsnow { animation: ffall 6s linear infinite; }
+      @keyframes ffall {
+        0% { transform: translateY(-10px); opacity: 0; }
+        15% { opacity: 0.85; }
+        85% { opacity: 0.7; }
+        100% { transform: translateY(96px); opacity: 0; }
+      }
+    </style>
+  </defs>
+  <g clip-path="url(#fclip)">
+    <rect width="900" height="88" fill="url(#fbg)"/>
+    <g fill="#FFFFFF">
+      <circle cx="70" cy="0" r="2" class="fsnow" style="animation-delay: -0.5s;"/>
+      <circle cx="190" cy="0" r="1.8" class="fsnow" style="animation-delay: -2.2s;"/>
+      <circle cx="330" cy="0" r="2.2" class="fsnow" style="animation-delay: -4.1s;"/>
+      <circle cx="510" cy="0" r="1.7" class="fsnow" style="animation-delay: -1.4s;"/>
+      <circle cx="670" cy="0" r="2.1" class="fsnow" style="animation-delay: -3.3s;"/>
+      <circle cx="810" cy="0" r="1.9" class="fsnow" style="animation-delay: -5.0s;"/>
+    </g>
+    <text x="450" y="38" text-anchor="middle" fill="#E0F2FE" font-family="'JetBrains Mono', Consolas, monospace" font-size="13.5" font-weight="700">❄  Merry Christmas &amp; Happy Coding  ❄</text>
+    <text x="450" y="62" text-anchor="middle" fill="#94A3B8" font-family="'Segoe UI', Arial, sans-serif" font-size="12">Open to Fresher Full-Stack / Frontend Developer roles in Da Nang &amp; Remote  ·  levanthang0166@gmail.com</text>
+    <rect x="0.6" y="0.6" width="898.8" height="86.8" rx="12" ry="12" fill="none" stroke="#38BDF8" stroke-opacity="0.25" stroke-width="1.2"/>
+  </g>
+</svg>
