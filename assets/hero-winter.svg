@@ -158,11 +158,11 @@
     <line x1="172" y1="68" x2="728" y2="68" stroke="#38BDF8" stroke-opacity="0.16" stroke-width="1"/>
 
     <!-- Terminal content -->
-    <text x="450" y="100" text-anchor="middle" fill="#38BDF8" font-family="'JetBrains Mono', Consolas, monospace" font-size="12.5" font-weight="600">$ whoami --winter-edition</text>
+    <text x="450" y="100" text-anchor="middle" fill="#38BDF8" font-family="'JetBrains Mono', Consolas, monospace" font-size="12.5" font-weight="600">❄  WELCOME TO MY PORTFOLIO  ❄</text>
     <text x="450" y="142" text-anchor="middle" fill="url(#nameGrad)" font-family="'Segoe UI', Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="1.5">LE VAN THANG</text>
     <text x="450" y="170" text-anchor="middle" fill="#CBD5E1" font-family="'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="600">Fresher Full-Stack Developer  |  React · Node.js · Spring Boot · 3D AI</text>
-    <text x="444" y="198" text-anchor="middle" fill="#94A3B8" font-family="'JetBrains Mono', Consolas, monospace" font-size="12">Da Nang, Vietnam  •  Ex-CodeGym (6 mos)  •  Duy Tan University (CMU)</text>
-    <rect x="687" y="187" width="8" height="13" fill="#38BDF8" class="cursor"/>
+    <text x="444" y="198" text-anchor="middle" fill="#94A3B8" font-family="'JetBrains Mono', Consolas, monospace" font-size="12">Da Nang, Vietnam  •  Ex-CodeGym (6 mos)  •  Open to Work</text>
+    <rect x="646" y="187" width="8" height="13" fill="#38BDF8" class="cursor"/>
 
     <!-- ANIMATED FALLING SNOWFLAKES -->
     <g fill="#FFFFFF">
