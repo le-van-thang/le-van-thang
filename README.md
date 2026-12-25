@@ -1,5 +1,5 @@
 <div align="center">
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0284C7&height=200&section=header&text=Le%20Van%20Thang&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=Full-Stack%20Software%20Engineer%20%7C%20React%20%7C%20Node.js%20%7C%20Spring%20Boot%20%7C%203D%20%26%20AI&descSize=15&descAlignY=62" width="100%" alt="Le Van Thang Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0284C7&height=200&section=header&text=Le%20Van%20Thang&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=Full-Stack%20Software%20Engineer%20%7C%20React%20%7C%20Node.js%20%7C%20Spring%20Boot%20%7C%203D%20AI&descSize=15&descAlignY=62" width="100%" alt="Le Van Thang Banner" />
 
   <p>
     <a href="https://git.io/typing-svg">
