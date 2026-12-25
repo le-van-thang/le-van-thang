@@ -3,15 +3,15 @@
 
   <p>
     <a href="mailto:levanthang0166@gmail.com">
-      <img src="https://img.shields.io/badge/Email-levanthang0166%40gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
+      <img src="https://img.shields.io/badge/Gmail-Contact_Me-0F172A?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
     </a>
     <a href="https://linkedin.com/in/levanthang-dev">
-      <img src="https://img.shields.io/badge/LinkedIn-levanthang--dev-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+      <img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
     <a href="https://c1-se-12-fit-vision3-d-ver2.vercel.app">
       <img src="https://img.shields.io/badge/Live_Demo-FitVision_3D-10B981?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" />
     </a>
-    <img src="https://komarev.com/ghpvc/?username=le-van-thang&label=Profile%20Views&color=0284C7&style=for-the-badge" alt="Profile Views" />
+    <img src="https://komarev.com/ghpvc/?username=le-van-thang&label=Views&color=0284C7&style=for-the-badge" alt="Profile Views" />
   </p>
 </div>
 
