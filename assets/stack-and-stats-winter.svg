@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 318" width="900" height="318">
+  <defs>
+    <linearGradient id="sbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070D19"/>
+      <stop offset="55%" stop-color="#0D1930"/>
+      <stop offset="100%" stop-color="#091324"/>
+    </linearGradient>
+    <clipPath id="swrap">
+      <rect width="900" height="318" rx="16" ry="16"/>
+    </clipPath>
+    <style>
+      .barAnim { animation: grow 1.6s ease-out forwards; transform-origin: left; }
+      @keyframes grow {
+        from { transform: scaleX(0); }
+        to { transform: scaleX(1); }
+      }
+      .ssnow { animation: sfall 8.5s linear infinite; }
+      @keyframes sfall {
+        0% { transform: translateY(-10px); opacity: 0; }
+        12% { opacity: 0.7; }
+        88% { opacity: 0.55; }
+        100% { transform: translateY(330px); opacity: 0; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#swrap)">
+    <rect width="900" height="318" fill="url(#sbg)"/>
+
+    <!-- LEFT PANEL: TECH STACK -->
+    <g transform="translate(24, 22)">
+      <rect width="430" height="274" rx="12" fill="#0F1C36" fill-opacity="0.9" stroke="#38BDF8" stroke-opacity="0.28" stroke-width="1.1"/>
+      <text x="16" y="28" fill="#38BDF8" font-family="'JetBrains Mono', Consolas, monospace" font-size="12.5" font-weight="700">$ ls stack/ --verified</text>
+      <line x1="16" y1="39" x2="414" y2="39" stroke="#38BDF8" stroke-opacity="0.16" stroke-width="1"/>
+
+      <!-- Row 1: Frontend -->
+      <text x="16" y="61" fill="#94A3B8" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5" font-weight="700">FRONTEND &amp; 3D WEB</text>
+      <g transform="translate(16, 69)" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5" font-weight="600">
+        <rect x="0" y="0" width="76" height="24" rx="6" fill="#1E293B" stroke="#38BDF8" stroke-opacity="0.45"/><text x="38" y="16" text-anchor="middle" fill="#7DD3FC">React 18/19</text>
+        <rect x="82" y="0" width="80" height="24" rx="6" fill="#1E293B" stroke="#38BDF8" stroke-opacity="0.45"/><text x="122" y="16" text-anchor="middle" fill="#7DD3FC">TypeScript</text>
+        <rect x="168" y="0" width="52" height="24" rx="6" fill="#1E293B" stroke="#818CF8" stroke-opacity="0.45"/><text x="194" y="16" text-anchor="middle" fill="#C7D2FE">Vite</text>
+        <rect x="226" y="0" width="76" height="24" rx="6" fill="#1E293B" stroke="#2DD4BF" stroke-opacity="0.45"/><text x="264" y="16" text-anchor="middle" fill="#99F6E4">Tailwind</text>
+        <rect x="308" y="0" width="78" height="24" rx="6" fill="#1E293B" stroke="#38BDF8" stroke-opacity="0.45"/><text x="347" y="16" text-anchor="middle" fill="#E0F2FE">Three.js</text>
+      </g>
+
+      <!-- Row 2: Backend -->
+      <text x="16" y="116" fill="#94A3B8" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5" font-weight="700">BACKEND &amp; REAL-TIME</text>
+      <g transform="translate(16, 124)" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5" font-weight="600">
+        <rect x="0" y="0" width="76" height="24" rx="6" fill="#1E293B" stroke="#34D399" stroke-opacity="0.45"/><text x="38" y="16" text-anchor="middle" fill="#6EE7B7">Node.js 22</text>
+        <rect x="82" y="0" width="72" height="24" rx="6" fill="#1E293B" stroke="#34D399" stroke-opacity="0.45"/><text x="118" y="16" text-anchor="middle" fill="#6EE7B7">Express</text>
+        <rect x="160" y="0" width="66" height="24" rx="6" fill="#1E293B" stroke="#FBBF24" stroke-opacity="0.45"/><text x="193" y="16" text-anchor="middle" fill="#FDE68A">Java 21</text>
+        <rect x="232" y="0" width="88" height="24" rx="6" fill="#1E293B" stroke="#34D399" stroke-opacity="0.45"/><text x="276" y="16" text-anchor="middle" fill="#6EE7B7">Spring Boot</text>
+        <rect x="326" y="0" width="66" height="24" rx="6" fill="#1E293B" stroke="#2DD4BF" stroke-opacity="0.45"/><text x="359" y="16" text-anchor="middle" fill="#99F6E4">FastAPI</text>
+      </g>
+
+      <!-- Row 3: Databases & AI -->
+      <text x="16" y="171" fill="#94A3B8" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5" font-weight="700">DATABASES &amp; COMPUTER VISION</text>
+      <g transform="translate(16, 179)" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5" font-weight="600">
+        <rect x="0" y="0" width="90" height="24" rx="6" fill="#1E293B" stroke="#60A5FA" stroke-opacity="0.45"/><text x="45" y="16" text-anchor="middle" fill="#BFDBFE">PostgreSQL</text>
+        <rect x="96" y="0" width="68" height="24" rx="6" fill="#1E293B" stroke="#60A5FA" stroke-opacity="0.45"/><text x="130" y="16" text-anchor="middle" fill="#BFDBFE">MySQL 8</text>
+        <rect x="170" y="0" width="56" height="24" rx="6" fill="#1E293B" stroke="#F87171" stroke-opacity="0.45"/><text x="198" y="16" text-anchor="middle" fill="#FCA5A5">Redis</text>
+        <rect x="232" y="0" width="72" height="24" rx="6" fill="#1E293B" stroke="#F87171" stroke-opacity="0.45"/><text x="268" y="16" text-anchor="middle" fill="#FCA5A5">PyTorch</text>
+        <rect x="310" y="0" width="72" height="24" rx="6" fill="#1E293B" stroke="#818CF8" stroke-opacity="0.45"/><text x="346" y="16" text-anchor="middle" fill="#C7D2FE">OpenCV</text>
+      </g>
+
+      <!-- Row 4: DevOps -->
+      <text x="16" y="226" fill="#94A3B8" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5" font-weight="700">DEVOPS &amp; DEPLOYMENT</text>
+      <g transform="translate(16, 234)" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5" font-weight="600">
+        <rect x="0" y="0" width="66" height="24" rx="6" fill="#1E293B" stroke="#38BDF8" stroke-opacity="0.45"/><text x="33" y="16" text-anchor="middle" fill="#7DD3FC">Docker</text>
+        <rect x="72" y="0" width="88" height="24" rx="6" fill="#1E293B" stroke="#60A5FA" stroke-opacity="0.45"/><text x="116" y="16" text-anchor="middle" fill="#BFDBFE">Kubernetes</text>
+        <rect x="166" y="0" width="60" height="24" rx="6" fill="#1E293B" stroke="#34D399" stroke-opacity="0.45"/><text x="196" y="16" text-anchor="middle" fill="#6EE7B7">Nginx</text>
+        <rect x="232" y="0" width="70" height="24" rx="6" fill="#1E293B" stroke="#FBBF24" stroke-opacity="0.45"/><text x="267" y="16" text-anchor="middle" fill="#FDE68A">Flyway</text>
+        <rect x="308" y="0" width="84" height="24" rx="6" fill="#1E293B" stroke="#818CF8" stroke-opacity="0.45"/><text x="350" y="16" text-anchor="middle" fill="#C7D2FE">GH Actions</text>
+      </g>
+    </g>
+
+    <!-- RIGHT PANEL: ALL-TIME STATS & TOP LANGUAGES -->
+    <g transform="translate(474, 22)">
+      <rect width="402" height="274" rx="12" fill="#0F1C36" fill-opacity="0.9" stroke="#38BDF8" stroke-opacity="0.28" stroke-width="1.1"/>
+      <text x="16" y="28" fill="#38BDF8" font-family="'JetBrains Mono', Consolas, monospace" font-size="12.5" font-weight="700">$ git stats --all-time (2024–2026)</text>
+      <line x1="16" y1="39" x2="386" y2="39" stroke="#38BDF8" stroke-opacity="0.16" stroke-width="1"/>
+
+      <!-- 3 Big Metric Boxes (Combined All Years) -->
+      <g transform="translate(16, 52)">
+        <rect x="0" y="0" width="116" height="66" rx="10" fill="#0B1324" stroke="#38BDF8" stroke-opacity="0.35"/>
+        <text x="58" y="31" text-anchor="middle" fill="#38BDF8" font-family="'Segoe UI', Arial, sans-serif" font-size="22" font-weight="800">901+</text>
+        <text x="58" y="51" text-anchor="middle" fill="#94A3B8" font-family="'JetBrains Mono', Consolas, monospace" font-size="9.5">ALL-TIME CONTRIB</text>
+
+        <rect x="127" y="0" width="116" height="66" rx="10" fill="#0B1324" stroke="#10B981" stroke-opacity="0.35"/>
+        <text x="185" y="31" text-anchor="middle" fill="#34D399" font-family="'Segoe UI', Arial, sans-serif" font-size="22" font-weight="800">868+</text>
+        <text x="185" y="51" text-anchor="middle" fill="#94A3B8" font-family="'JetBrains Mono', Consolas, monospace" font-size="9.5">2026 COMMITS</text>
+
+        <rect x="254" y="0" width="116" height="66" rx="10" fill="#0B1324" stroke="#FBBF24" stroke-opacity="0.35"/>
+        <text x="312" y="31" text-anchor="middle" fill="#FBBF24" font-family="'Segoe UI', Arial, sans-serif" font-size="22" font-weight="800">14+</text>
+        <text x="312" y="51" text-anchor="middle" fill="#94A3B8" font-family="'JetBrains Mono', Consolas, monospace" font-size="9.5">REPOS &amp; 2 ORGS</text>
+      </g>
+
+      <!-- Language Breakdown -->
+      <text x="16" y="142" fill="#94A3B8" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5" font-weight="700">$ cloc --languages</text>
+
+      <g transform="translate(16, 154)" font-family="'JetBrains Mono', Consolas, monospace" font-size="11">
+        <!-- TypeScript -->
+        <text x="0" y="12" fill="#E2E8F0">TypeScript</text>
+        <text x="370" y="12" text-anchor="end" fill="#7DD3FC">60.4%</text>
+        <rect x="92" y="3" width="225" height="10" rx="5" fill="#1E293B"/>
+        <rect x="92" y="3" width="136" height="10" rx="5" fill="#38BDF8" class="barAnim"/>
+
+        <!-- Python -->
+        <text x="0" y="36" fill="#E2E8F0">Python</text>
+        <text x="370" y="36" text-anchor="end" fill="#6EE7B7">19.7%</text>
+        <rect x="92" y="27" width="225" height="10" rx="5" fill="#1E293B"/>
+        <rect x="92" y="27" width="68" height="10" rx="5" fill="#10B981" class="barAnim"/>
+
+        <!-- Java / Spring -->
+        <text x="0" y="60" fill="#E2E8F0">Java / C#</text>
+        <text x="370" y="60" text-anchor="end" fill="#FDE68A">8.5%</text>
+        <rect x="92" y="51" width="225" height="10" rx="5" fill="#1E293B"/>
+        <rect x="92" y="51" width="38" height="10" rx="5" fill="#F59E0B" class="barAnim"/>
+
+        <!-- JavaScript -->
+        <text x="0" y="84" fill="#E2E8F0">JavaScript</text>
+        <text x="370" y="84" text-anchor="end" fill="#FDE047">7.3%</text>
+        <rect x="92" y="75" width="225" height="10" rx="5" fill="#1E293B"/>
+        <rect x="92" y="75" width="32" height="10" rx="5" fill="#EAB308" class="barAnim"/>
+
+        <!-- HTML/CSS -->
+        <text x="0" y="108" fill="#E2E8F0">HTML / CSS</text>
+        <text x="370" y="108" text-anchor="end" fill="#C7D2FE">4.1%</text>
+        <rect x="92" y="99" width="225" height="10" rx="5" fill="#1E293B"/>
+        <rect x="92" y="99" width="22" height="10" rx="5" fill="#818CF8" class="barAnim"/>
+      </g>
+    </g>
+
+    <!-- Subtle falling snow -->
+    <g fill="#FFFFFF">
+      <circle cx="140" cy="0" r="1.7" class="ssnow" style="animation-delay: -0.7s;"/>
+      <circle cx="445" cy="0" r="2.0" class="ssnow" style="animation-delay: -3.4s;"/>
+      <circle cx="690" cy="0" r="1.6" class="ssnow" style="animation-delay: -5.2s;"/>
+      <circle cx="840" cy="0" r="1.9" class="ssnow" style="animation-delay: -2.1s;"/>
+    </g>
+
+    <rect x="0.6" y="0.6" width="898.8" height="316.8" rx="16" ry="16" fill="none" stroke="#38BDF8" stroke-opacity="0.24" stroke-width="1.2"/>
+  </g>
+</svg>

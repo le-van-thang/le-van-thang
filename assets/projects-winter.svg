@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 352" width="900" height="352">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070D19"/>
+      <stop offset="50%" stop-color="#0D1930"/>
+      <stop offset="100%" stop-color="#0A1426"/>
+    </linearGradient>
+    <linearGradient id="accentCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+    <linearGradient id="accentGreen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <linearGradient id="accentGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#FBBF24"/>
+    </linearGradient>
+    <clipPath id="wrap">
+      <rect width="900" height="352" rx="16" ry="16"/>
+    </clipPath>
+    <style>
+      .psnow { animation: pfall 9s linear infinite; }
+      @keyframes pfall {
+        0% { transform: translateY(-10px); opacity: 0; }
+        12% { opacity: 0.7; }
+        88% { opacity: 0.6; }
+        100% { transform: translateY(362px); opacity: 0; }
+      }
+      .pdot { animation: ppulse 2.4s ease-in-out infinite; }
+      @keyframes ppulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#wrap)">
+    <rect width="900" height="352" fill="url(#bg)"/>
+
+    <!-- Header bar -->
+    <text x="26" y="34" fill="#38BDF8" font-family="'JetBrains Mono', Consolas, monospace" font-size="13.5" font-weight="700">$ ls projects/ --featured</text>
+    <text x="874" y="34" text-anchor="end" fill="#64748B" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5">3 Verified Production &amp; Research Builds</text>
+    <line x1="24" y1="46" x2="876" y2="46" stroke="#38BDF8" stroke-opacity="0.18" stroke-width="1"/>
+
+    <!-- CARD 01: FITVISION 3D -->
+    <g transform="translate(24, 62)">
+      <rect width="416" height="162" rx="12" fill="#0F1C36" fill-opacity="0.92" stroke="#38BDF8" stroke-opacity="0.32" stroke-width="1.1"/>
+      <rect width="416" height="3.5" rx="2" fill="url(#accentCyan)"/>
+      <circle cx="20" cy="24" r="4.5" fill="#38BDF8" class="pdot"/>
+      <text x="32" y="28" fill="#F8FAFC" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="800">01 · FitVision 3D</text>
+      <rect x="292" y="13" width="110" height="20" rx="10" fill="#0284C7" fill-opacity="0.25" stroke="#38BDF8" stroke-opacity="0.5" stroke-width="0.8"/>
+      <text x="347" y="27" text-anchor="middle" fill="#7DD3FC" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" font-weight="700">CAPSTONE &amp; AI</text>
+
+      <text x="16" y="48" fill="#94A3B8" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600">Team Leader (5 devs) · 380+ commits · MAE 1.28 cm</text>
+      <text x="16" y="69" fill="#CBD5E1" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5">Microservices 3D body sizing (13 ISO 8559-1 metrics),</text>
+      <text x="16" y="86" fill="#CBD5E1" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5">Three.js WebGL Mannequin, Zero-Retention RAM privacy,</text>
+      <text x="16" y="103" fill="#CBD5E1" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5">&amp; self-trained PyTorch AnthCalibNet v3 + SMPLer-X.</text>
+
+      <!-- Pills -->
+      <g font-family="'JetBrains Mono', Consolas, monospace" font-size="10" font-weight="600">
+        <rect x="16" y="120" width="66" height="22" rx="6" fill="#1E293B" stroke="#38BDF8" stroke-opacity="0.4"/><text x="49" y="135" text-anchor="middle" fill="#7DD3FC">React 19</text>
+        <rect x="88" y="120" width="76" height="22" rx="6" fill="#1E293B" stroke="#38BDF8" stroke-opacity="0.4"/><text x="126" y="135" text-anchor="middle" fill="#7DD3FC">Three.js</text>
+        <rect x="170" y="120" width="68" height="22" rx="6" fill="#1E293B" stroke="#34D399" stroke-opacity="0.4"/><text x="204" y="135" text-anchor="middle" fill="#6EE7B7">Node 22</text>
+        <rect x="244" y="120" width="84" height="22" rx="6" fill="#1E293B" stroke="#818CF8" stroke-opacity="0.4"/><text x="286" y="135" text-anchor="middle" fill="#C7D2FE">Postgres 16</text>
+        <rect x="334" y="120" width="66" height="22" rx="6" fill="#1E293B" stroke="#F87171" stroke-opacity="0.4"/><text x="367" y="135" text-anchor="middle" fill="#FCA5A5">PyTorch</text>
+      </g>
+    </g>
+
+    <!-- CARD 02: DAU GIA VIET -->
+    <g transform="translate(460, 62)">
+      <rect width="416" height="162" rx="12" fill="#0F1C36" fill-opacity="0.92" stroke="#10B981" stroke-opacity="0.32" stroke-width="1.1"/>
+      <rect width="416" height="3.5" rx="2" fill="url(#accentGreen)"/>
+      <circle cx="20" cy="24" r="4.5" fill="#10B981" class="pdot"/>
+      <text x="32" y="28" fill="#F8FAFC" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="800">02 · Dau Gia Viet</text>
+      <rect x="278" y="13" width="124" height="20" rx="10" fill="#059669" fill-opacity="0.25" stroke="#34D399" stroke-opacity="0.5" stroke-width="0.8"/>
+      <text x="340" y="27" text-anchor="middle" fill="#6EE7B7" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" font-weight="700">CODEGYM · 6 MOS</text>
+
+      <text x="16" y="48" fill="#94A3B8" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600">Full-Stack Dev (6 devs) · 17 MySQL Tables · K8s CI/CD</text>
+      <text x="16" y="69" fill="#CBD5E1" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5">Real-time online auction platform with Google OAuth 2.0</text>
+      <text x="16" y="86" fill="#CBD5E1" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5">+ JWT, STOMP WebSockets, PayPal/e-wallet checkout,</text>
+      <text x="16" y="103" fill="#CBD5E1" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5">A4 PDF invoicing, Flyway migrations &amp; Kubernetes.</text>
+
+      <!-- Pills -->
+      <g font-family="'JetBrains Mono', Consolas, monospace" font-size="10" font-weight="600">
+        <rect x="16" y="120" width="60" height="22" rx="6" fill="#1E293B" stroke="#FBBF24" stroke-opacity="0.45"/><text x="46" y="135" text-anchor="middle" fill="#FDE68A">Java 21</text>
+        <rect x="82" y="120" width="88" height="22" rx="6" fill="#1E293B" stroke="#34D399" stroke-opacity="0.45"/><text x="126" y="135" text-anchor="middle" fill="#6EE7B7">Spring Boot</text>
+        <rect x="176" y="120" width="66" height="22" rx="6" fill="#1E293B" stroke="#38BDF8" stroke-opacity="0.45"/><text x="209" y="135" text-anchor="middle" fill="#7DD3FC">React 18</text>
+        <rect x="248" y="120" width="68" height="22" rx="6" fill="#1E293B" stroke="#60A5FA" stroke-opacity="0.45"/><text x="282" y="135" text-anchor="middle" fill="#BFDBFE">MySQL 8</text>
+        <rect x="322" y="120" width="78" height="22" rx="6" fill="#1E293B" stroke="#818CF8" stroke-opacity="0.45"/><text x="361" y="135" text-anchor="middle" fill="#C7D2FE">Docker/K8s</text>
+      </g>
+    </g>
+
+    <!-- CARD 03: SLEEPSHIELD (FULL WIDTH) -->
+    <g transform="translate(24, 240)">
+      <rect width="852" height="92" rx="12" fill="#0F1C36" fill-opacity="0.92" stroke="#F59E0B" stroke-opacity="0.32" stroke-width="1.1"/>
+      <rect width="852" height="3.5" rx="2" fill="url(#accentGold)"/>
+      <circle cx="20" cy="26" r="4.5" fill="#FBBF24" class="pdot"/>
+      <text x="32" y="30" fill="#F8FAFC" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="800">03 · SleepShield — Real-Time Driver Drowsiness Detection</text>
+      <rect x="722" y="15" width="114" height="20" rx="10" fill="#D97706" fill-opacity="0.24" stroke="#FBBF24" stroke-opacity="0.5" stroke-width="0.8"/>
+      <text x="779" y="29" text-anchor="middle" fill="#FDE68A" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" font-weight="700">SOLO · CV/AI</text>
+
+      <text x="16" y="53" fill="#CBD5E1" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5">Live webcam fatigue monitoring using OpenCV + MediaPipe Face Mesh (468 landmarks) computing real-time Eye Aspect Ratio (EAR &lt; 0.23),</text>
+      <text x="16" y="70" fill="#CBD5E1" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5">triggering instant Pygame acoustic alarms, snapshot capture &amp; CSV telemetry logging in a Tkinter GUI.</text>
+
+      <g font-family="'JetBrains Mono', Consolas, monospace" font-size="10" font-weight="600" transform="translate(592, 54)">
+        <rect x="0" y="0" width="58" height="22" rx="6" fill="#1E293B" stroke="#FBBF24" stroke-opacity="0.45"/><text x="29" y="15" text-anchor="middle" fill="#FDE68A">Python</text>
+        <rect x="64" y="0" width="60" height="22" rx="6" fill="#1E293B" stroke="#818CF8" stroke-opacity="0.45"/><text x="94" y="15" text-anchor="middle" fill="#C7D2FE">OpenCV</text>
+        <rect x="130" y="0" width="76" height="22" rx="6" fill="#1E293B" stroke="#34D399" stroke-opacity="0.45"/><text x="168" y="15" text-anchor="middle" fill="#6EE7B7">MediaPipe</text>
+        <rect x="212" y="0" width="32" height="22" rx="6" fill="#1E293B" stroke="#38BDF8" stroke-opacity="0.45"/><text x="228" y="15" text-anchor="middle" fill="#7DD3FC">CV</text>
+      </g>
+    </g>
+
+    <!-- Subtle falling snow -->
+    <g fill="#FFFFFF">
+      <circle cx="80" cy="0" r="1.8" class="psnow" style="animation-delay: -1s;"/>
+      <circle cx="290" cy="0" r="1.5" class="psnow" style="animation-delay: -4s;"/>
+      <circle cx="520" cy="0" r="2.0" class="psnow" style="animation-delay: -2.4s;"/>
+      <circle cx="760" cy="0" r="1.6" class="psnow" style="animation-delay: -6.5s;"/>
+      <circle cx="860" cy="0" r="1.9" class="psnow" style="animation-delay: -3.2s;"/>
+    </g>
+
+    <rect x="0.6" y="0.6" width="898.8" height="350.8" rx="16" ry="16" fill="none" stroke="#38BDF8" stroke-opacity="0.24" stroke-width="1.2"/>
+  </g>
+</svg>
